@@ -1,0 +1,17 @@
+{
+  "name": "lost-in-gla-university",
+  "version": "1.0.0",
+  "main": "app.js",
+
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "multer": "^2.0.2",
+    "uuid": "^13.0.0"
+  }
+}
